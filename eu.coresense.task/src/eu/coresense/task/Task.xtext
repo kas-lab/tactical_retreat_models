@@ -1,0 +1,23 @@
+grammar eu.coresense.task.Task with org.eclipse.xtext.common.Terminals
+import "http://www.ipa.fraunhofer.de/ros" as ros
+import "http://caosd.lcc.uma.es/BasicFMmetamodel" as BasicFMmetamodel
+import "https://coresense.eu/common" as common
+generate task "http://www.coresense.eu/task/Task"
+
+Model:
+	(imports+=Import*)
+	tasks+=Task*;
+	
+Task:
+	 name=ID action=[ros::ActionSpec] variant=[BasicFMmetamodel::Feature] relation=TemporalRelation?;
+	 
+TemporalRelation:
+	type=TemporalType relatedTask=[Task]
+;
+
+enum TemporalType: 
+	MEETS="Meets" | PRECEDES="Precedes" | OVERLAPS="Overlaps" | STARTS="Starts" | FINISHES="Finishes" | DURING="During" | EQUALS="Equals" ;
+	
+Import returns common::Import:
+	'import' importURI=STRING ';'
+;

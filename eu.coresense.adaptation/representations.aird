@@ -1,17 +1,999 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<viewpoint:DAnalysis xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" uid="_FIRdAGMUEfCDq6JBnpNRYg" version="15.4.1.202403191723">
-  <semanticResources>model/generated/Tactics.ecore</semanticResources>
-  <semanticResources>platform:/resource/fms.metamodel/model/BasicFMmetamodel.ecore</semanticResources>
-  <semanticResources>platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.ecore</semanticResources>
-  <semanticResources>platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore</semanticResources>
-  <semanticResources>platform:/resource/de.fraunhofer.ipa.ros/model/ros.ecore</semanticResources>
-  <semanticResources>platform:/resource/de.fraunhofer.ipa.ros/model/PrimitivesTypes.ecore</semanticResources>
-  <semanticResources>model/generated/Tactics.genmodel</semanticResources>
-  <semanticResources>platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.genmodel</semanticResources>
-  <semanticResources>platform:/resource/de.fraunhofer.ipa.ros/model/ros.genmodel</semanticResources>
-  <semanticResources>platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.genmodel</semanticResources>
-  <semanticResources>platform:/resource/fms.metamodel/model/BasicFMmetamodel.genmodel</semanticResources>
-  <semanticResources>src/eu/coresense/adaptation/GenerateTactics.mwe2</semanticResources>
-  <semanticResources>src/eu/coresense/adaptation/generator/TacticsGenerator.xtend</semanticResources>
-  <semanticResources>src-gen/eu/coresense/adaptation/Tactics.xtextbin</semanticResources>
-</viewpoint:DAnalysis>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
+  <viewpoint:DAnalysis uid="_FIRdAGMUEfCDq6JBnpNRYg" selectedViews="_bkEkkOTmEfGPtJpwYhcYiA" version="15.4.1.202403191723">
+    <semanticResources>model/generated/Tactics.ecore</semanticResources>
+    <semanticResources>platform:/resource/fms.metamodel/model/BasicFMmetamodel.ecore</semanticResources>
+    <semanticResources>platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.ecore</semanticResources>
+    <semanticResources>platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore</semanticResources>
+    <semanticResources>platform:/resource/de.fraunhofer.ipa.ros/model/ros.ecore</semanticResources>
+    <semanticResources>platform:/resource/de.fraunhofer.ipa.ros/model/PrimitivesTypes.ecore</semanticResources>
+    <semanticResources>model/generated/Tactics.genmodel</semanticResources>
+    <semanticResources>platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.genmodel</semanticResources>
+    <semanticResources>platform:/resource/de.fraunhofer.ipa.ros/model/ros.genmodel</semanticResources>
+    <semanticResources>platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.genmodel</semanticResources>
+    <semanticResources>platform:/resource/fms.metamodel/model/BasicFMmetamodel.genmodel</semanticResources>
+    <semanticResources>src/eu/coresense/adaptation/GenerateTactics.mwe2</semanticResources>
+    <semanticResources>src/eu/coresense/adaptation/generator/TacticsGenerator.xtend</semanticResources>
+    <semanticResources>src-gen/eu/coresense/adaptation/Tactics.xtextbin</semanticResources>
+    <semanticResources>platform:/resource/eu.coresense.common/model/common.ecore</semanticResources>
+    <semanticResources>platform:/resource/eu.coresense.requirements/model/generated/RequirementsModel.ecore</semanticResources>
+    <semanticResources>platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore</semanticResources>
+    <semanticResources>platform:/resource/eu.coresense.requirements/model/generated/RequirementsModel.genmodel</semanticResources>
+    <semanticResources>platform:/resource/eu.coresense.common/model/common.genmodel</semanticResources>
+    <semanticResources>platform:/resource/eu.coresense.context/model/generated/ContextModel.genmodel</semanticResources>
+    <semanticResources>platform:/resource/eu.coresense.variability/model/generated/FeatureModel.ecore</semanticResources>
+    <ownedViews xmi:type="viewpoint:DView" uid="_bkEkkOTmEfGPtJpwYhcYiA">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']"/>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_b3tSQOTmEfGPtJpwYhcYiA" name="tactics package dependencies" repPath="#_b3sEIOTmEfGPtJpwYhcYiA" changeId="1795181554223">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']"/>
+        <target xmi:type="ecore:EPackage" href="model/generated/Tactics.ecore#/"/>
+      </ownedRepresentationDescriptors>
+    </ownedViews>
+  </viewpoint:DAnalysis>
+  <diagram:DSemanticDiagram uid="_b3sEIOTmEfGPtJpwYhcYiA">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_b30nAOTmEfGPtJpwYhcYiA" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_b30nAeTmEfGPtJpwYhcYiA" type="Sirius" element="_b3sEIOTmEfGPtJpwYhcYiA" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_dUVBQuTmEfGPtJpwYhcYiA" type="2003" element="_dUTMEOTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_dUVoUOTmEfGPtJpwYhcYiA" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_dUVoUeTmEfGPtJpwYhcYiA" type="7004">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_dUVoUuTmEfGPtJpwYhcYiA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_dUVoU-TmEfGPtJpwYhcYiA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_dUVBQ-TmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_dUVBROTmEfGPtJpwYhcYiA" y="396"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_eDsotOTmEfGPtJpwYhcYiA" type="2003" element="_eDrakOTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_eDtPwOTmEfGPtJpwYhcYiA" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_eDtPweTmEfGPtJpwYhcYiA" type="7004">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_eDtPwuTmEfGPtJpwYhcYiA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_eDtPw-TmEfGPtJpwYhcYiA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_eDsoteTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_eDsotuTmEfGPtJpwYhcYiA" x="228" y="96"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_e7fzYuTmEfGPtJpwYhcYiA" type="2003" element="_e7cwEOTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_e7fzZeTmEfGPtJpwYhcYiA" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_e7fzZuTmEfGPtJpwYhcYiA" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_e7gacOTmEfGPtJpwYhcYiA" type="3010" element="_e7elQOTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_e7gaceTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_e7gacuTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_e7gac-TmEfGPtJpwYhcYiA" type="3010" element="_e7fMUeTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_e7gadOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_e7gadeTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_jJI4h-TmEfGPtJpwYhcYiA" type="3010" element="_jJHqYeTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_jJI4iOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_jJI4ieTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_pFVxMOTmEfGPtJpwYhcYiA" type="3010" element="_pFPDg-TmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFVxMeTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFVxMuTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_pFVxM-TmEfGPtJpwYhcYiA" type="3010" element="_pFPDheTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFVxNOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFVxNeTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_pFVxNuTmEfGPtJpwYhcYiA" type="3010" element="_pFPqkOTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFVxN-TmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFVxOOTmEfGPtJpwYhcYiA"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_e7fzZ-TmEfGPtJpwYhcYiA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_e7fzaOTmEfGPtJpwYhcYiA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_e7fzY-TmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_e7fzZOTmEfGPtJpwYhcYiA" x="359" y="396"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_gT80EOTmEfGPtJpwYhcYiA" type="2003" element="_gT4ioOTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_gT80E-TmEfGPtJpwYhcYiA" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_gT80FOTmEfGPtJpwYhcYiA" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_gT80F-TmEfGPtJpwYhcYiA" type="3010" element="_gT6-4uTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_gT80GOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_gT80GeTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_lpzedOTmEfGPtJpwYhcYiA" type="3010" element="_lpwbI-TmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_lpzedeTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_lpzeduTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_pFVxOeTmEfGPtJpwYhcYiA" type="3010" element="_pFPqlOTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFVxOuTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFVxO-TmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_gT80GuTmEfGPtJpwYhcYiA" type="3010" element="_gT6-5OTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_gT80G-TmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_gT80HOTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_gT9bIOTmEfGPtJpwYhcYiA" type="3010" element="_gT6-5uTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_gT9bIeTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_gT9bIuTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_gT9bI-TmEfGPtJpwYhcYiA" type="3010" element="_gT7l8eTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_gT9bJOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_gT9bJeTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_gT9bJuTmEfGPtJpwYhcYiA" type="3010" element="_gT7l8-TmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_gT9bJ-TmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_gT9bKOTmEfGPtJpwYhcYiA"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_gT80FeTmEfGPtJpwYhcYiA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_gT80FuTmEfGPtJpwYhcYiA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_gT80EeTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gT80EuTmEfGPtJpwYhcYiA" x="327" y="756"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_jJI4gOTmEfGPtJpwYhcYiA" type="2003" element="_jJFOIOTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_jJI4g-TmEfGPtJpwYhcYiA" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_jJI4hOTmEfGPtJpwYhcYiA" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_pFVxPOTmEfGPtJpwYhcYiA" type="3010" element="_pFQRoOTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFVxPeTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFVxPuTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_pFVxP-TmEfGPtJpwYhcYiA" type="3010" element="_pFQRouTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFVxQOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFVxQeTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_pFVxQuTmEfGPtJpwYhcYiA" type="3010" element="_pFQRpOTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFVxQ-TmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFVxROTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_pFWYQOTmEfGPtJpwYhcYiA" type="3010" element="_pFQRpuTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFWYQeTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFWYQuTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_pFWYQ-TmEfGPtJpwYhcYiA" type="3010" element="_pFQRqOTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFWYROTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFWYReTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_pFWYRuTmEfGPtJpwYhcYiA" type="3010" element="_pFQ4seTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFWYR-TmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFWYSOTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_pFWYSeTmEfGPtJpwYhcYiA" type="3010" element="_pFQ4s-TmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFWYSuTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFWYS-TmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_pFWYTOTmEfGPtJpwYhcYiA" type="3010" element="_pFQ4teTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFWYTeTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFWYTuTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_pFWYT-TmEfGPtJpwYhcYiA" type="3010" element="_pFQ4t-TmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFWYUOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFWYUeTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_pFWYUuTmEfGPtJpwYhcYiA" type="3010" element="_pFQ4ueTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFWYU-TmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFWYVOTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_pFWYVeTmEfGPtJpwYhcYiA" type="3010" element="_pFRfwOTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFWYVuTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFWYV-TmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_pFW_UOTmEfGPtJpwYhcYiA" type="3010" element="_pFRfwuTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFW_UeTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFW_UuTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_pFW_U-TmEfGPtJpwYhcYiA" type="3010" element="_pFRfxOTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFW_VOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFW_VeTmEfGPtJpwYhcYiA"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_jJI4heTmEfGPtJpwYhcYiA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_jJI4huTmEfGPtJpwYhcYiA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_jJI4geTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jJI4guTmEfGPtJpwYhcYiA" x="530" y="96"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_lpy3aeTmEfGPtJpwYhcYiA" type="2003" element="_lptX0OTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_lpzecOTmEfGPtJpwYhcYiA" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_lpzeceTmEfGPtJpwYhcYiA" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_lpzed-TmEfGPtJpwYhcYiA" type="3010" element="_lpxCM-TmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_lpzeeOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_lpzeeeTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_lp0FgOTmEfGPtJpwYhcYiA" type="3010" element="_lpxCNeTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_lp0FgeTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_lp0FguTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_lp0Fg-TmEfGPtJpwYhcYiA" type="3010" element="_lpxCN-TmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_lp0FhOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_lp0FheTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_lp0FhuTmEfGPtJpwYhcYiA" type="3010" element="_lpxpQeTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_lp0Fh-TmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_lp0FiOTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_lp0FieTmEfGPtJpwYhcYiA" type="3010" element="_lpxpQ-TmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_lp0FiuTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_lp0Fi-TmEfGPtJpwYhcYiA"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_lpzecuTmEfGPtJpwYhcYiA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_lpzec-TmEfGPtJpwYhcYiA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_lpy3auTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lpy3a-TmEfGPtJpwYhcYiA" x="84" y="588"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_ntOHsOTmEfGPtJpwYhcYiA" type="2003" element="_ntJPMOTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_ntOHs-TmEfGPtJpwYhcYiA" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_ntOHtOTmEfGPtJpwYhcYiA" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_ntOHt-TmEfGPtJpwYhcYiA" type="3010" element="_ntMSgOTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_ntOHuOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_ntOHueTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_ntOuwOTmEfGPtJpwYhcYiA" type="3010" element="_ntMSguTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_ntOuweTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_ntOuwuTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_ntOuw-TmEfGPtJpwYhcYiA" type="3010" element="_ntMShOTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_ntOuxOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_ntOuxeTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_ntOuxuTmEfGPtJpwYhcYiA" type="3010" element="_ntMShuTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_ntOux-TmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_ntOuyOTmEfGPtJpwYhcYiA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_pFW_VuTmEfGPtJpwYhcYiA" type="3010" element="_pFSG2OTmEfGPtJpwYhcYiA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_pFW_V-TmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pFW_WOTmEfGPtJpwYhcYiA"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_ntOHteTmEfGPtJpwYhcYiA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_ntOHtuTmEfGPtJpwYhcYiA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_ntOHseTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ntOHsuTmEfGPtJpwYhcYiA" x="528" y="588"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_pFVKIOTmEfGPtJpwYhcYiA" type="2003" element="_pFMnQOTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_pFVKI-TmEfGPtJpwYhcYiA" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_pFVKJOTmEfGPtJpwYhcYiA" type="7004">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_pFVKJeTmEfGPtJpwYhcYiA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_pFVKJuTmEfGPtJpwYhcYiA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_pFVKIeTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pFVKIuTmEfGPtJpwYhcYiA" x="708"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_b30nAuTmEfGPtJpwYhcYiA"/>
+        <edges xmi:type="notation:Edge" xmi:id="_e7gaduTmEfGPtJpwYhcYiA" type="4001" element="_e7fMU-TmEfGPtJpwYhcYiA" source="_e7fzYuTmEfGPtJpwYhcYiA" target="_eDsotOTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_e7gaeuTmEfGPtJpwYhcYiA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_e7gae-TmEfGPtJpwYhcYiA" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_e7gafOTmEfGPtJpwYhcYiA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_e7gafeTmEfGPtJpwYhcYiA" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_e7gafuTmEfGPtJpwYhcYiA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_e7gaf-TmEfGPtJpwYhcYiA" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_e7gad-TmEfGPtJpwYhcYiA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_e7gaeOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_e7gaeeTmEfGPtJpwYhcYiA" points="[-1, 0, 173, 60]$[-175, -60, -1, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_e7hBgOTmEfGPtJpwYhcYiA" id="(0.5039370078740157,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_e7hBgeTmEfGPtJpwYhcYiA" id="(0.5060240963855421,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_gT9bKeTmEfGPtJpwYhcYiA" type="4001" element="_gT7l-eTmEfGPtJpwYhcYiA" source="_gT80EOTmEfGPtJpwYhcYiA" target="_eDsotOTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_gT9bLeTmEfGPtJpwYhcYiA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gT9bLuTmEfGPtJpwYhcYiA" x="9" y="3"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_gT9bL-TmEfGPtJpwYhcYiA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gT9bMOTmEfGPtJpwYhcYiA" x="-9" y="-3"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_gT9bMeTmEfGPtJpwYhcYiA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gT9bMuTmEfGPtJpwYhcYiA" x="-4" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_gT9bKuTmEfGPtJpwYhcYiA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_gT9bK-TmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_gT9bLOTmEfGPtJpwYhcYiA" points="[0, 0, 135, 621]$[-136, -368, -1, 253]$[-136, -621, -1, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gT-CMOTmEfGPtJpwYhcYiA" id="(0.5042016806722689,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gT-CMeTmEfGPtJpwYhcYiA" id="(0.5060240963855421,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_gT-CMuTmEfGPtJpwYhcYiA" type="4001" element="_gT8NBOTmEfGPtJpwYhcYiA" source="_gT80EOTmEfGPtJpwYhcYiA" target="_e7fzYuTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_gT-CNuTmEfGPtJpwYhcYiA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gT-CN-TmEfGPtJpwYhcYiA" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_gT-COOTmEfGPtJpwYhcYiA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gT-COeTmEfGPtJpwYhcYiA" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_gT-COuTmEfGPtJpwYhcYiA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gT-CO-TmEfGPtJpwYhcYiA" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_gT-CM-TmEfGPtJpwYhcYiA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_gT-CNOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_gT-CNeTmEfGPtJpwYhcYiA" points="[-1, 0, -39, 231]$[29, -61, -9, 170]$[31, -171, -7, 60]$[37, -231, -1, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gT-pQOTmEfGPtJpwYhcYiA" id="(0.5042016806722689,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gT-pQeTmEfGPtJpwYhcYiA" id="(0.5039370078740157,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_gT-pQuTmEfGPtJpwYhcYiA" type="4001" element="_gT8NCeTmEfGPtJpwYhcYiA" source="_gT80EOTmEfGPtJpwYhcYiA" target="_dUVBQuTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_gT-pRuTmEfGPtJpwYhcYiA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gT-pR-TmEfGPtJpwYhcYiA" x="-30" y="-9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_gT-pSOTmEfGPtJpwYhcYiA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gT-pSeTmEfGPtJpwYhcYiA" x="-9" y="11"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_gT-pSuTmEfGPtJpwYhcYiA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gT-pS-TmEfGPtJpwYhcYiA" x="12" y="11"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_gT-pQ-TmEfGPtJpwYhcYiA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_gT-pROTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_gT-pReTmEfGPtJpwYhcYiA" points="[0, 0, 329, 321]$[-423, -24, -94, 297]$[-407, -232, -78, 89]$[-329, -321, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gT-pTOTmEfGPtJpwYhcYiA" id="(0.5042016806722689,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gT-pTeTmEfGPtJpwYhcYiA" id="(0.5042735042735043,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_jJJfkOTmEfGPtJpwYhcYiA" type="4001" element="_jJIRgOTmEfGPtJpwYhcYiA" source="_e7fzYuTmEfGPtJpwYhcYiA" target="_jJI4gOTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_jJJflOTmEfGPtJpwYhcYiA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jJJfleTmEfGPtJpwYhcYiA" x="20" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_jJJfluTmEfGPtJpwYhcYiA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jJJfl-TmEfGPtJpwYhcYiA" x="-13" y="-8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_jJJfmOTmEfGPtJpwYhcYiA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jJJfmeTmEfGPtJpwYhcYiA" x="-12" y="-7"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_jJJfkeTmEfGPtJpwYhcYiA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_jJJfkuTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_jJJfk-TmEfGPtJpwYhcYiA" points="[-1, 0, -156, 60]$[154, -60, -1, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_jJKGoOTmEfGPtJpwYhcYiA" id="(0.5039370078740157,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_jJKGoeTmEfGPtJpwYhcYiA" id="(0.5023041474654378,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_lp0FjOTmEfGPtJpwYhcYiA" type="4001" element="_lpyQZOTmEfGPtJpwYhcYiA" source="_gT80EOTmEfGPtJpwYhcYiA" target="_lpy3aeTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_lp0FkOTmEfGPtJpwYhcYiA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lp0FkeTmEfGPtJpwYhcYiA" x="-10" y="-3"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_lp0skOTmEfGPtJpwYhcYiA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lp0skeTmEfGPtJpwYhcYiA" x="16" y="2"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_lp0skuTmEfGPtJpwYhcYiA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lp0sk-TmEfGPtJpwYhcYiA" x="16" y="2"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_lp0FjeTmEfGPtJpwYhcYiA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_lp0FjuTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_lp0Fj-TmEfGPtJpwYhcYiA" points="[-1, 0, 202, 60]$[-204, -60, -1, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_lp0slOTmEfGPtJpwYhcYiA" id="(0.5042016806722689,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_lp0sleTmEfGPtJpwYhcYiA" id="(0.5031847133757962,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_lp0sluTmEfGPtJpwYhcYiA" type="4001" element="_lpyQaeTmEfGPtJpwYhcYiA" source="_lpy3aeTmEfGPtJpwYhcYiA" target="_eDsotOTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_lp0smuTmEfGPtJpwYhcYiA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lp0sm-TmEfGPtJpwYhcYiA" x="-2" y="12"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_lp0snOTmEfGPtJpwYhcYiA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lp0sneTmEfGPtJpwYhcYiA" x="6" y="-8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_lp1ToOTmEfGPtJpwYhcYiA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lp1ToeTmEfGPtJpwYhcYiA" x="3" y="-7"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_lp0sl-TmEfGPtJpwYhcYiA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_lp0smOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_lp0smeTmEfGPtJpwYhcYiA" points="[-1, 0, -68, 247]$[34, -61, -33, 186]$[36, -187, -31, 60]$[66, -247, -1, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_lp1TouTmEfGPtJpwYhcYiA" id="(0.5031847133757962,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_lp1To-TmEfGPtJpwYhcYiA" id="(0.5060240963855421,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_lp1TpOTmEfGPtJpwYhcYiA" type="4001" element="_lpyQbuTmEfGPtJpwYhcYiA" source="_lpy3aeTmEfGPtJpwYhcYiA" target="_dUVBQuTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_lp1TqOTmEfGPtJpwYhcYiA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lp1TqeTmEfGPtJpwYhcYiA" x="-3" y="11"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_lp1TquTmEfGPtJpwYhcYiA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lp1Tq-TmEfGPtJpwYhcYiA" x="4" y="-7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_lp1TrOTmEfGPtJpwYhcYiA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lp1TreTmEfGPtJpwYhcYiA" x="5" y="-7"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_lp1TpeTmEfGPtJpwYhcYiA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_lp1TpuTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_lp1Tp-TmEfGPtJpwYhcYiA" points="[-1, 0, 126, 60]$[-128, -60, -1, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_lp1TruTmEfGPtJpwYhcYiA" id="(0.5031847133757962,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_lp1Tr-TmEfGPtJpwYhcYiA" id="(0.5042735042735043,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_lp1TsOTmEfGPtJpwYhcYiA" type="4001" element="_lpy3ZOTmEfGPtJpwYhcYiA" source="_lpy3aeTmEfGPtJpwYhcYiA" target="_e7fzYuTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_lp1TtOTmEfGPtJpwYhcYiA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lp1TteTmEfGPtJpwYhcYiA" x="-14" y="7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_lp1TtuTmEfGPtJpwYhcYiA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lp1Tt-TmEfGPtJpwYhcYiA" x="8" y="-4"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_lp1TuOTmEfGPtJpwYhcYiA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lp1TueTmEfGPtJpwYhcYiA" x="3" y="-5"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_lp1TseTmEfGPtJpwYhcYiA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_lp1TsuTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_lp1Ts-TmEfGPtJpwYhcYiA" points="[0, 0, -187, 67]$[187, -67, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_lp16sOTmEfGPtJpwYhcYiA" id="(0.5031847133757962,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_lp16seTmEfGPtJpwYhcYiA" id="(0.2755905511811024,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_ntOuyeTmEfGPtJpwYhcYiA" type="4001" element="_ntNgqOTmEfGPtJpwYhcYiA" source="_gT80EOTmEfGPtJpwYhcYiA" target="_ntOHsOTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_ntOuzeTmEfGPtJpwYhcYiA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ntOuzuTmEfGPtJpwYhcYiA" y="-9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ntOuz-TmEfGPtJpwYhcYiA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ntOu0OTmEfGPtJpwYhcYiA" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ntOu0eTmEfGPtJpwYhcYiA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ntOu0uTmEfGPtJpwYhcYiA" x="1" y="9"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_ntOuyuTmEfGPtJpwYhcYiA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_ntOuy-TmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ntOuzOTmEfGPtJpwYhcYiA" points="[-1, 0, -206, 60]$[204, -60, -1, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ntPV0OTmEfGPtJpwYhcYiA" id="(0.5042016806722689,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ntPV0eTmEfGPtJpwYhcYiA" id="(0.5019607843137255,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_ntPV0uTmEfGPtJpwYhcYiA" type="4001" element="_ntNgreTmEfGPtJpwYhcYiA" source="_ntOHsOTmEfGPtJpwYhcYiA" target="_dUVBQuTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_ntPV1uTmEfGPtJpwYhcYiA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ntPV1-TmEfGPtJpwYhcYiA" x="2" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ntPV2OTmEfGPtJpwYhcYiA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ntPV2eTmEfGPtJpwYhcYiA" x="-2" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ntPV2uTmEfGPtJpwYhcYiA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ntPV2-TmEfGPtJpwYhcYiA" x="-5" y="-9"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_ntPV0-TmEfGPtJpwYhcYiA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_ntPV1OTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ntPV1eTmEfGPtJpwYhcYiA" points="[0, 0, 538, 153]$[-380, -68, 158, 85]$[-538, -153, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ntP84OTmEfGPtJpwYhcYiA" id="(0.5019607843137255,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ntP84eTmEfGPtJpwYhcYiA" id="(0.5042735042735043,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_ntP84uTmEfGPtJpwYhcYiA" type="4001" element="_ntNgsuTmEfGPtJpwYhcYiA" source="_ntOHsOTmEfGPtJpwYhcYiA" target="_jJI4gOTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_ntP85uTmEfGPtJpwYhcYiA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ntP85-TmEfGPtJpwYhcYiA" x="4" y="-9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ntP86OTmEfGPtJpwYhcYiA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ntP86eTmEfGPtJpwYhcYiA" x="-4" y="9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ntP86uTmEfGPtJpwYhcYiA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ntP86-TmEfGPtJpwYhcYiA" x="-4" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_ntP84-TmEfGPtJpwYhcYiA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_ntP85OTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ntP85eTmEfGPtJpwYhcYiA" points="[-1, 0, 11, 247]$[4, -61, 16, 186]$[4, -187, 16, 60]$[-13, -247, -1, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ntP87OTmEfGPtJpwYhcYiA" id="(0.5019607843137255,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ntP87eTmEfGPtJpwYhcYiA" id="(0.5023041474654378,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_pFW_WeTmEfGPtJpwYhcYiA" type="4001" element="_pFTVDOTmEfGPtJpwYhcYiA" source="_e7fzYuTmEfGPtJpwYhcYiA" target="_pFVKIOTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_pFW_XeTmEfGPtJpwYhcYiA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pFW_XuTmEfGPtJpwYhcYiA" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_pFW_X-TmEfGPtJpwYhcYiA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pFW_YOTmEfGPtJpwYhcYiA" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_pFW_YeTmEfGPtJpwYhcYiA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pFW_YuTmEfGPtJpwYhcYiA" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_pFW_WuTmEfGPtJpwYhcYiA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_pFW_W-TmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_pFW_XOTmEfGPtJpwYhcYiA" points="[-1, 0, -311, 359]$[0, -299, -310, 60]$[309, -359, -1, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_pFXmYOTmEfGPtJpwYhcYiA" id="(0.5039370078740157,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_pFXmYeTmEfGPtJpwYhcYiA" id="(0.5027322404371585,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_pFXmYuTmEfGPtJpwYhcYiA" type="4001" element="_pFT8AuTmEfGPtJpwYhcYiA" source="_gT80EOTmEfGPtJpwYhcYiA" target="_pFVKIOTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_pFXmZuTmEfGPtJpwYhcYiA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pFXmZ-TmEfGPtJpwYhcYiA" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_pFXmaOTmEfGPtJpwYhcYiA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pFXmaeTmEfGPtJpwYhcYiA" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_pFXmauTmEfGPtJpwYhcYiA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pFXma-TmEfGPtJpwYhcYiA" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_pFXmY-TmEfGPtJpwYhcYiA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_pFXmZOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_pFXmZeTmEfGPtJpwYhcYiA" points="[-1, 0, -349, 717]$[377, -61, 29, 656]$[377, -657, 29, 60]$[347, -717, -1, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_pFYNcOTmEfGPtJpwYhcYiA" id="(0.5042016806722689,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_pFYNceTmEfGPtJpwYhcYiA" id="(0.5027322404371585,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_pFYNcuTmEfGPtJpwYhcYiA" type="4001" element="_pFT8B-TmEfGPtJpwYhcYiA" source="_jJI4gOTmEfGPtJpwYhcYiA" target="_pFVKIOTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_pFYNduTmEfGPtJpwYhcYiA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pFYNd-TmEfGPtJpwYhcYiA" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_pFYNeOTmEfGPtJpwYhcYiA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pFYNeeTmEfGPtJpwYhcYiA" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_pFYNeuTmEfGPtJpwYhcYiA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pFYNe-TmEfGPtJpwYhcYiA" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_pFYNc-TmEfGPtJpwYhcYiA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_pFYNdOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_pFYNdeTmEfGPtJpwYhcYiA" points="[-1, 0, -156, 60]$[154, -60, -1, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_pFYNfOTmEfGPtJpwYhcYiA" id="(0.5023041474654378,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_pFYNfeTmEfGPtJpwYhcYiA" id="(0.5027322404371585,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_pFYNfuTmEfGPtJpwYhcYiA" type="4001" element="_pFT8DOTmEfGPtJpwYhcYiA" source="_ntOHsOTmEfGPtJpwYhcYiA" target="_pFVKIOTmEfGPtJpwYhcYiA">
+          <children xmi:type="notation:Node" xmi:id="_pFYNguTmEfGPtJpwYhcYiA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pFYNg-TmEfGPtJpwYhcYiA" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_pFYNhOTmEfGPtJpwYhcYiA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pFYNheTmEfGPtJpwYhcYiA" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_pFY0gOTmEfGPtJpwYhcYiA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pFY0geTmEfGPtJpwYhcYiA" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_pFYNf-TmEfGPtJpwYhcYiA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_pFYNgOTmEfGPtJpwYhcYiA" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_pFYNgeTmEfGPtJpwYhcYiA" points="[-1, 0, -144, 546]$[141, -248, -2, 298]$[142, -546, -1, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_pFY0guTmEfGPtJpwYhcYiA" id="(0.5019607843137255,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_pFY0g-TmEfGPtJpwYhcYiA" id="(0.5027322404371585,1.0)"/>
+        </edges>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_b31OEOTmEfGPtJpwYhcYiA" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_b31OEeTmEfGPtJpwYhcYiA"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_dUTMEOTmEfGPtJpwYhcYiA" name="http://caosd.lcc.uma.es/BasicFMmetamodel" incomingEdges="_gT8NCeTmEfGPtJpwYhcYiA _lpyQbuTmEfGPtJpwYhcYiA _ntNgreTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="platform:/resource/fms.metamodel/model/BasicFMmetamodel.ecore#/"/>
+      <semanticElements xmi:type="ecore:EPackage" href="platform:/resource/fms.metamodel/model/BasicFMmetamodel.ecore#/"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_dUTMEeTmEfGPtJpwYhcYiA" labelAlignment="LEFT" borderSize="1" borderSizeComputationExpression="1" borderColor="125,125,125" backgroundStyle="Liquid" foregroundColor="217,210,220">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_eDrakOTmEfGPtJpwYhcYiA" name="https://coresense.eu/common" incomingEdges="_e7fMU-TmEfGPtJpwYhcYiA _gT7l-eTmEfGPtJpwYhcYiA _lpyQaeTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="platform:/resource/eu.coresense.common/model/common.ecore#/"/>
+      <semanticElements xmi:type="ecore:EPackage" href="platform:/resource/eu.coresense.common/model/common.ecore#/"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_eDrakeTmEfGPtJpwYhcYiA" labelAlignment="LEFT" borderSize="1" borderSizeComputationExpression="1" borderColor="125,125,125" backgroundStyle="Liquid" foregroundColor="217,210,220">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_e7cwEOTmEfGPtJpwYhcYiA" name="http://www.coresense.eu/context/ContextModel" outgoingEdges="_e7fMU-TmEfGPtJpwYhcYiA _jJIRgOTmEfGPtJpwYhcYiA _pFTVDOTmEfGPtJpwYhcYiA" incomingEdges="_gT8NBOTmEfGPtJpwYhcYiA _lpy3ZOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore#/"/>
+      <semanticElements xmi:type="ecore:EPackage" href="platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore#/"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_e7cwEeTmEfGPtJpwYhcYiA" labelAlignment="LEFT" borderSize="1" borderSizeComputationExpression="1" borderColor="125,125,125" backgroundStyle="Liquid" foregroundColor="217,210,220">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_e7elQOTmEfGPtJpwYhcYiA" name="ContextModel (2)" tooltipText="Dependency to https://coresense.eu/common: &#xA; - EReference imports refers to type Import in package common">
+        <target xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore#//ContextModel"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore#//ContextModel"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_e7fMUOTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_e7fMUeTmEfGPtJpwYhcYiA" name="ContextVar (4)" tooltipText="Dependency to https://coresense.eu/common: &#xA; - EReference thresholds refers to type Literal in package common">
+        <target xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore#//ContextVar"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore#//ContextVar"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_e7fMUuTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_jJHqYeTmEfGPtJpwYhcYiA" name="QualifiedRef (2)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/rossystem: &#xA; - EReference node refers to type RosNode in package system">
+        <target xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore#//QualifiedRef"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore#//QualifiedRef"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_jJHqYuTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFPDg-TmEfGPtJpwYhcYiA" name="QualifiedPublisherRef (3)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/rossystem: &#xA; - EReference node refers to type RosNode in package system&#xA;Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference publisher refers to type Publisher in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore#//QualifiedPublisherRef"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore#//QualifiedPublisherRef"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFPDhOTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFPDheTmEfGPtJpwYhcYiA" name="QualifiedServiceServerRef (4)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/rossystem: &#xA; - EReference node refers to type RosNode in package system&#xA;Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference serviceServer refers to type ServiceServer in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore#//QualifiedServiceServerRef"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore#//QualifiedServiceServerRef"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFPDhuTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFPqkOTmEfGPtJpwYhcYiA" name="QualifiedActionServerRef (4)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/rossystem: &#xA; - EReference node refers to type RosNode in package system&#xA;Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference actionServer refers to type ActionServer in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore#//QualifiedActionServerRef"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore#//QualifiedActionServerRef"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFPqkeTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_e7fMU-TmEfGPtJpwYhcYiA" sourceNode="_e7cwEOTmEfGPtJpwYhcYiA" targetNode="_eDrakOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore#/"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_e7fMVOTmEfGPtJpwYhcYiA" lineStyle="dash" size="2" strokeColor="239,41,41">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_e7fMVeTmEfGPtJpwYhcYiA"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_gT4ioOTmEfGPtJpwYhcYiA" name="http://www.coresense.eu/adaptation/Tactics" outgoingEdges="_gT7l-eTmEfGPtJpwYhcYiA _gT8NBOTmEfGPtJpwYhcYiA _gT8NCeTmEfGPtJpwYhcYiA _lpyQZOTmEfGPtJpwYhcYiA _ntNgqOTmEfGPtJpwYhcYiA _pFT8AuTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="model/generated/Tactics.ecore#/"/>
+      <semanticElements xmi:type="ecore:EPackage" href="model/generated/Tactics.ecore#/"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_gT5JsOTmEfGPtJpwYhcYiA" labelAlignment="LEFT" borderSize="1" borderSizeComputationExpression="1" borderColor="125,125,125" backgroundStyle="Liquid" foregroundColor="217,210,220">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_gT6-4uTmEfGPtJpwYhcYiA" name="TacticsModel (3)" tooltipText="Dependency to https://coresense.eu/common: &#xA; - EReference imports refers to type Import in package common">
+        <target xmi:type="ecore:EClass" href="model/generated/Tactics.ecore#//TacticsModel"/>
+        <semanticElements xmi:type="ecore:EClass" href="model/generated/Tactics.ecore#//TacticsModel"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_gT6-4-TmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_lpwbI-TmEfGPtJpwYhcYiA" name="Tactic (1)" tooltipText="Dependency to http://www.coresense.eu/requirements/RequirementsModel: &#xA; - EReference requirement refers to type Requirement in package requirementsModel">
+        <target xmi:type="ecore:EClass" href="model/generated/Tactics.ecore#//Tactic"/>
+        <semanticElements xmi:type="ecore:EClass" href="model/generated/Tactics.ecore#//Tactic"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_lpwbJOTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFPqlOTmEfGPtJpwYhcYiA" name="ActionTactics (3)" tooltipText="Dependency to http://www.coresense.eu/requirements/RequirementsModel: &#xA; - EReference requirement refers to type Requirement in package requirementsModel&#xA;Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference action refers to type ActionSpec in package ros">
+        <target xmi:type="ecore:EClass" href="model/generated/Tactics.ecore#//ActionTactics"/>
+        <semanticElements xmi:type="ecore:EClass" href="model/generated/Tactics.ecore#//ActionTactics"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFPqleTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_gT6-5OTmEfGPtJpwYhcYiA" name="ContextCondition (3)" tooltipText="Dependency to http://www.coresense.eu/context/ContextModel: &#xA; - EReference contextVar refers to type ContextVar in package contextModel&#xA;Dependency to https://coresense.eu/common: &#xA; - EAttribute operator refers to type MathOperator in package common">
+        <target xmi:type="ecore:EClass" href="model/generated/Tactics.ecore#//ContextCondition"/>
+        <semanticElements xmi:type="ecore:EClass" href="model/generated/Tactics.ecore#//ContextCondition"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_gT6-5eTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_gT6-5uTmEfGPtJpwYhcYiA" name="ContextThresholdCondition (3)" tooltipText="Dependency to http://www.coresense.eu/context/ContextModel: &#xA; - EReference contextVar refers to type ContextVar in package contextModel&#xA;Dependency to https://coresense.eu/common: &#xA; - EAttribute operator refers to type MathOperator in package common&#xA; - EReference thresholdValue refers to type Literal in package common">
+        <target xmi:type="ecore:EClass" href="model/generated/Tactics.ecore#//ContextThresholdCondition"/>
+        <semanticElements xmi:type="ecore:EClass" href="model/generated/Tactics.ecore#//ContextThresholdCondition"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_gT7l8OTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_gT7l8eTmEfGPtJpwYhcYiA" name="ContextContextCondition (3)" tooltipText="Dependency to http://www.coresense.eu/context/ContextModel: &#xA; - EReference contextVar refers to type ContextVar in package contextModel&#xA; - EReference otherContextVar refers to type ContextVar in package contextModel&#xA;Dependency to https://coresense.eu/common: &#xA; - EAttribute operator refers to type MathOperator in package common">
+        <target xmi:type="ecore:EClass" href="model/generated/Tactics.ecore#//ContextContextCondition"/>
+        <semanticElements xmi:type="ecore:EClass" href="model/generated/Tactics.ecore#//ContextContextCondition"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_gT7l8uTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_gT7l8-TmEfGPtJpwYhcYiA" name="QualifiedFeatureRef (2)" tooltipText="Dependency to http://coresense.eu/resolution/ResolutionModel: &#xA; - EReference model refers to type ResolutionModel in package resolutionModel&#xA;Dependency to http://caosd.lcc.uma.es/BasicFMmetamodel: &#xA; - EReference feature refers to type Feature in package BasicFMmetamodel">
+        <target xmi:type="ecore:EClass" href="model/generated/Tactics.ecore#//QualifiedFeatureRef"/>
+        <semanticElements xmi:type="ecore:EClass" href="model/generated/Tactics.ecore#//QualifiedFeatureRef"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_gT7l9OTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_gT7l-eTmEfGPtJpwYhcYiA" sourceNode="_gT4ioOTmEfGPtJpwYhcYiA" targetNode="_eDrakOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="model/generated/Tactics.ecore#/"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_gT8NAOTmEfGPtJpwYhcYiA" lineStyle="dash" size="2" strokeColor="239,41,41">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_gT8NAeTmEfGPtJpwYhcYiA"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_gT8NBOTmEfGPtJpwYhcYiA" sourceNode="_gT4ioOTmEfGPtJpwYhcYiA" targetNode="_e7cwEOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="model/generated/Tactics.ecore#/"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_gT8NBeTmEfGPtJpwYhcYiA" lineStyle="dash" size="2" strokeColor="239,41,41">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_gT8NBuTmEfGPtJpwYhcYiA"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_gT8NCeTmEfGPtJpwYhcYiA" sourceNode="_gT4ioOTmEfGPtJpwYhcYiA" targetNode="_dUTMEOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="model/generated/Tactics.ecore#/"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_gT8NCuTmEfGPtJpwYhcYiA" lineStyle="dash" size="2" strokeColor="239,41,41">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_gT8NC-TmEfGPtJpwYhcYiA"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_jJFOIOTmEfGPtJpwYhcYiA" name="http://www.ipa.fraunhofer.de/rossystem" outgoingEdges="_pFT8B-TmEfGPtJpwYhcYiA" incomingEdges="_jJIRgOTmEfGPtJpwYhcYiA _ntNgsuTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#/"/>
+      <semanticElements xmi:type="ecore:EPackage" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#/"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_jJFOIeTmEfGPtJpwYhcYiA" labelAlignment="LEFT" borderSize="1" borderSizeComputationExpression="1" borderColor="125,125,125" backgroundStyle="Liquid" foregroundColor="217,210,220">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFQRoOTmEfGPtJpwYhcYiA" name="System (3)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference parameter refers to type Parameter in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//System"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//System"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFQRoeTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFQRouTmEfGPtJpwYhcYiA" name="RosNode (3)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference from refers to type Node in package ros&#xA; - EReference parent refers to type Node in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosNode"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosNode"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFQRo-TmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFQRpOTmEfGPtJpwYhcYiA" name="RosPublisherReference (2)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference from refers to type Publisher in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosPublisherReference"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosPublisherReference"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFQRpeTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFQRpuTmEfGPtJpwYhcYiA" name="RosSubscriberReference (2)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference from refers to type Subscriber in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosSubscriberReference"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosSubscriberReference"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFQRp-TmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFQRqOTmEfGPtJpwYhcYiA" name="RosServiceServerReference (2)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference from refers to type ServiceServer in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosServiceServerReference"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosServiceServerReference"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFQ4sOTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFQ4seTmEfGPtJpwYhcYiA" name="RosServiceClientReference (2)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference from refers to type ServiceClient in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosServiceClientReference"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosServiceClientReference"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFQ4suTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFQ4s-TmEfGPtJpwYhcYiA" name="RosActionServerReference (2)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference from refers to type ActionServer in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosActionServerReference"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosActionServerReference"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFQ4tOTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFQ4teTmEfGPtJpwYhcYiA" name="RosActionClientReference (2)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference from refers to type ActionClient in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosActionClientReference"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosActionClientReference"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFQ4tuTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFQ4t-TmEfGPtJpwYhcYiA" name="RosParameterReference (2)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference from refers to type Parameter in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosParameterReference"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosParameterReference"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFQ4uOTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFQ4ueTmEfGPtJpwYhcYiA" name="RosParameter (2)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference value refers to type ParameterValue in package ros&#xA; - EReference from refers to type Parameter in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosParameter"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosParameter"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFQ4uuTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFRfwOTmEfGPtJpwYhcYiA" name="RosTopicConnection (2)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference from refers to type Publisher in package ros&#xA; - EReference to refers to type Subscriber in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosTopicConnection"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosTopicConnection"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFRfweTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFRfwuTmEfGPtJpwYhcYiA" name="RosServiceConnection (2)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference from refers to type ServiceServer in package ros&#xA; - EReference to refers to type ServiceClient in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosServiceConnection"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosServiceConnection"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFRfw-TmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFRfxOTmEfGPtJpwYhcYiA" name="RosActionConnection (2)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference from refers to type ActionServer in package ros&#xA; - EReference to refers to type ActionClient in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosActionConnection"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#//RosActionConnection"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFRfxeTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_jJIRgOTmEfGPtJpwYhcYiA" sourceNode="_e7cwEOTmEfGPtJpwYhcYiA" targetNode="_jJFOIOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore#/"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_jJIRgeTmEfGPtJpwYhcYiA" lineStyle="dash" size="2" strokeColor="239,41,41">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_jJIRguTmEfGPtJpwYhcYiA"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_lptX0OTmEfGPtJpwYhcYiA" name="http://www.coresense.eu/requirements/RequirementsModel" outgoingEdges="_lpyQaeTmEfGPtJpwYhcYiA _lpyQbuTmEfGPtJpwYhcYiA _lpy3ZOTmEfGPtJpwYhcYiA" incomingEdges="_lpyQZOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="platform:/resource/eu.coresense.requirements/model/generated/RequirementsModel.ecore#/"/>
+      <semanticElements xmi:type="ecore:EPackage" href="platform:/resource/eu.coresense.requirements/model/generated/RequirementsModel.ecore#/"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_lpt-4OTmEfGPtJpwYhcYiA" labelAlignment="LEFT" borderSize="1" borderSizeComputationExpression="1" borderColor="125,125,125" backgroundStyle="Liquid" foregroundColor="217,210,220">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_lpxCM-TmEfGPtJpwYhcYiA" name="RequirementsModel (2)" tooltipText="Dependency to https://coresense.eu/common: &#xA; - EReference imports refers to type Import in package common">
+        <target xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.requirements/model/generated/RequirementsModel.ecore#//RequirementsModel"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.requirements/model/generated/RequirementsModel.ecore#//RequirementsModel"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_lpxCNOTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_lpxCNeTmEfGPtJpwYhcYiA" name="FeatureQualifier (1)" tooltipText="Dependency to http://caosd.lcc.uma.es/BasicFMmetamodel: &#xA; - EReference feature refers to type Feature in package BasicFMmetamodel">
+        <target xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.requirements/model/generated/RequirementsModel.ecore#//FeatureQualifier"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.requirements/model/generated/RequirementsModel.ecore#//FeatureQualifier"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_lpxCNuTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_lpxCN-TmEfGPtJpwYhcYiA" name="Condition (3)" tooltipText="Dependency to http://www.coresense.eu/context/ContextModel: &#xA; - EReference measurement refers to type ContextVar in package contextModel&#xA;Dependency to https://coresense.eu/common: &#xA; - EAttribute operator refers to type MathOperator in package common&#xA; - EReference value refers to type Literal in package common">
+        <target xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.requirements/model/generated/RequirementsModel.ecore#//Condition"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.requirements/model/generated/RequirementsModel.ecore#//Condition"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_lpxpQOTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_lpxpQeTmEfGPtJpwYhcYiA" name="AsCloseLit (2)" tooltipText="Dependency to https://coresense.eu/common: &#xA; - EReference quantity refers to type Literal in package common">
+        <target xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.requirements/model/generated/RequirementsModel.ecore#//AsCloseLit"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.requirements/model/generated/RequirementsModel.ecore#//AsCloseLit"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_lpxpQuTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_lpxpQ-TmEfGPtJpwYhcYiA" name="Quantifiable (2)" tooltipText="Dependency to http://www.coresense.eu/context/ContextModel: &#xA; - EReference contextVariable refers to type ContextVar in package contextModel">
+        <target xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.requirements/model/generated/RequirementsModel.ecore#//Quantifiable"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.requirements/model/generated/RequirementsModel.ecore#//Quantifiable"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_lpxpROTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_lpyQZOTmEfGPtJpwYhcYiA" sourceNode="_gT4ioOTmEfGPtJpwYhcYiA" targetNode="_lptX0OTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="model/generated/Tactics.ecore#/"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_lpyQZeTmEfGPtJpwYhcYiA" lineStyle="dash" size="2" strokeColor="239,41,41">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_lpyQZuTmEfGPtJpwYhcYiA"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_lpyQaeTmEfGPtJpwYhcYiA" sourceNode="_lptX0OTmEfGPtJpwYhcYiA" targetNode="_eDrakOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="platform:/resource/eu.coresense.requirements/model/generated/RequirementsModel.ecore#/"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_lpyQauTmEfGPtJpwYhcYiA" lineStyle="dash" size="2" strokeColor="239,41,41">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_lpyQa-TmEfGPtJpwYhcYiA"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_lpyQbuTmEfGPtJpwYhcYiA" sourceNode="_lptX0OTmEfGPtJpwYhcYiA" targetNode="_dUTMEOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="platform:/resource/eu.coresense.requirements/model/generated/RequirementsModel.ecore#/"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_lpy3YOTmEfGPtJpwYhcYiA" lineStyle="dash" size="2" strokeColor="239,41,41">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_lpy3YeTmEfGPtJpwYhcYiA"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_lpy3ZOTmEfGPtJpwYhcYiA" sourceNode="_lptX0OTmEfGPtJpwYhcYiA" targetNode="_e7cwEOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="platform:/resource/eu.coresense.requirements/model/generated/RequirementsModel.ecore#/"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_lpy3ZeTmEfGPtJpwYhcYiA" lineStyle="dash" size="2" strokeColor="239,41,41">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_lpy3ZuTmEfGPtJpwYhcYiA"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_ntJPMOTmEfGPtJpwYhcYiA" name="http://coresense.eu/resolution/ResolutionModel" outgoingEdges="_ntNgreTmEfGPtJpwYhcYiA _ntNgsuTmEfGPtJpwYhcYiA _pFT8DOTmEfGPtJpwYhcYiA" incomingEdges="_ntNgqOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.ecore#/"/>
+      <semanticElements xmi:type="ecore:EPackage" href="platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.ecore#/"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_ntJPMeTmEfGPtJpwYhcYiA" labelAlignment="LEFT" borderSize="1" borderSizeComputationExpression="1" borderColor="125,125,125" backgroundStyle="Liquid" foregroundColor="217,210,220">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_ntMSgOTmEfGPtJpwYhcYiA" name="ResolutionModel (4)" tooltipText="Dependency to http://caosd.lcc.uma.es/BasicFMmetamodel: &#xA; - EReference featureModel refers to type FeatureModel in package BasicFMmetamodel&#xA;Dependency to http://www.ipa.fraunhofer.de/rossystem: &#xA; - EReference rossystem refers to type System in package system">
+        <target xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.ecore#//ResolutionModel"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.ecore#//ResolutionModel"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_ntMSgeTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_ntMSguTmEfGPtJpwYhcYiA" name="FunctionalMapping (2)" tooltipText="Dependency to http://caosd.lcc.uma.es/BasicFMmetamodel: &#xA; - EReference feature refers to type Feature in package BasicFMmetamodel&#xA;Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference action refers to type ActionSpec in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.ecore#//FunctionalMapping"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.ecore#//FunctionalMapping"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_ntMSg-TmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_ntMShOTmEfGPtJpwYhcYiA" name="FeatureReference (1)" tooltipText="Dependency to http://caosd.lcc.uma.es/BasicFMmetamodel: &#xA; - EReference parent refers to type Feature in package BasicFMmetamodel&#xA; - EReference feature refers to type Feature in package BasicFMmetamodel">
+        <target xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.ecore#//FeatureReference"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.ecore#//FeatureReference"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_ntMSheTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_ntMShuTmEfGPtJpwYhcYiA" name="Reconfiguration (1)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/rossystem: &#xA; - EReference node refers to type RosNode in package system">
+        <target xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.ecore#//Reconfiguration"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.ecore#//Reconfiguration"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_ntMSh-TmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pFSG2OTmEfGPtJpwYhcYiA" name="SetParam (3)" tooltipText="Dependency to http://www.ipa.fraunhofer.de/rossystem: &#xA; - EReference node refers to type RosNode in package system&#xA;Dependency to http://www.ipa.fraunhofer.de/ros: &#xA; - EReference param refers to type Parameter in package ros&#xA; - EReference value refers to type ParameterValue in package ros">
+        <target xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.ecore#//SetParam"/>
+        <semanticElements xmi:type="ecore:EClass" href="platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.ecore#//SetParam"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_pFSG2eTmEfGPtJpwYhcYiA" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@subNodeMappings[name='EClassfierIntroducingDependency']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_ntNgqOTmEfGPtJpwYhcYiA" sourceNode="_gT4ioOTmEfGPtJpwYhcYiA" targetNode="_ntJPMOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="model/generated/Tactics.ecore#/"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_ntNgqeTmEfGPtJpwYhcYiA" lineStyle="dash" size="2" strokeColor="239,41,41">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_ntNgquTmEfGPtJpwYhcYiA"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_ntNgreTmEfGPtJpwYhcYiA" sourceNode="_ntJPMOTmEfGPtJpwYhcYiA" targetNode="_dUTMEOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.ecore#/"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_ntNgruTmEfGPtJpwYhcYiA" lineStyle="dash" size="2" strokeColor="239,41,41">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_ntNgr-TmEfGPtJpwYhcYiA"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_ntNgsuTmEfGPtJpwYhcYiA" sourceNode="_ntJPMOTmEfGPtJpwYhcYiA" targetNode="_jJFOIOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.ecore#/"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_ntNgs-TmEfGPtJpwYhcYiA" lineStyle="dash" size="2" strokeColor="239,41,41">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_ntNgtOTmEfGPtJpwYhcYiA"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_pFMnQOTmEfGPtJpwYhcYiA" name="http://www.ipa.fraunhofer.de/ros" incomingEdges="_pFTVDOTmEfGPtJpwYhcYiA _pFT8AuTmEfGPtJpwYhcYiA _pFT8B-TmEfGPtJpwYhcYiA _pFT8DOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="platform:/resource/de.fraunhofer.ipa.ros/model/ros.ecore#/"/>
+      <semanticElements xmi:type="ecore:EPackage" href="platform:/resource/de.fraunhofer.ipa.ros/model/ros.ecore#/"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_pFMnQeTmEfGPtJpwYhcYiA" labelAlignment="LEFT" borderSize="1" borderSizeComputationExpression="1" borderColor="125,125,125" backgroundStyle="Liquid" foregroundColor="217,210,220">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@containerMappings[name='Analyzed%20Package']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_pFTVDOTmEfGPtJpwYhcYiA" sourceNode="_e7cwEOTmEfGPtJpwYhcYiA" targetNode="_pFMnQOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="platform:/resource/eu.coresense.context/model/generated/ContextModel.ecore#/"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_pFTVDeTmEfGPtJpwYhcYiA" lineStyle="dash" size="2" strokeColor="239,41,41">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_pFTVDuTmEfGPtJpwYhcYiA"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_pFT8AuTmEfGPtJpwYhcYiA" sourceNode="_gT4ioOTmEfGPtJpwYhcYiA" targetNode="_pFMnQOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="model/generated/Tactics.ecore#/"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_pFT8A-TmEfGPtJpwYhcYiA" lineStyle="dash" size="2" strokeColor="239,41,41">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_pFT8BOTmEfGPtJpwYhcYiA"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_pFT8B-TmEfGPtJpwYhcYiA" sourceNode="_jJFOIOTmEfGPtJpwYhcYiA" targetNode="_pFMnQOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="platform:/resource/de.fraunhofer.ipa.rossystem/model/rossystem.ecore#/"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_pFT8COTmEfGPtJpwYhcYiA" lineStyle="dash" size="2" strokeColor="239,41,41">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_pFT8CeTmEfGPtJpwYhcYiA"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_pFT8DOTmEfGPtJpwYhcYiA" sourceNode="_ntJPMOTmEfGPtJpwYhcYiA" targetNode="_pFMnQOTmEfGPtJpwYhcYiA">
+      <target xmi:type="ecore:EPackage" href="platform:/resource/eu.coresense.resolution/model/generated/ResolutionModel.ecore#/"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_pFT8DeTmEfGPtJpwYhcYiA" lineStyle="dash" size="2" strokeColor="239,41,41">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_pFT8DuTmEfGPtJpwYhcYiA"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer/@edgeMappings[name='Package%20Dependency']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_b3srMOTmEfGPtJpwYhcYiA"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']/@ownedRepresentations[name='Dependencies']/@defaultLayer"/>
+    <target xmi:type="ecore:EPackage" href="model/generated/Tactics.ecore#/"/>
+  </diagram:DSemanticDiagram>
+</xmi:XMI>

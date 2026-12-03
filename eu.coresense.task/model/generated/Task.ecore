@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" name="task" nsURI="http://www.coresense.eu/task/Task" nsPrefix="task">
+  <eClassifiers xsi:type="ecore:EClass" name="Model">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="imports" upperBound="-1"
+        eType="ecore:EClass platform:/resource/eu.coresense.common/model/common.ecore#//Import"
+        containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="tasks" upperBound="-1"
+        eType="#//Task" containment="true"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Task">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="action" eType="ecore:EClass platform:/resource/de.fraunhofer.ipa.ros/model/ros.ecore#//ActionSpec"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="variant" eType="ecore:EClass platform:/resource/fms.metamodel/model/BasicFMmetamodel.ecore#//Feature"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="relation" eType="#//TemporalRelation"
+        containment="true"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="TemporalRelation">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="type" eType="#//TemporalType"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="relatedTask" eType="#//Task"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="TemporalType">
+    <eLiterals name="MEETS" literal="Meets"/>
+    <eLiterals name="PRECEDES" value="1" literal="Precedes"/>
+    <eLiterals name="OVERLAPS" value="2" literal="Overlaps"/>
+    <eLiterals name="STARTS" value="3" literal="Starts"/>
+    <eLiterals name="FINISHES" value="4" literal="Finishes"/>
+    <eLiterals name="DURING" value="5" literal="During"/>
+    <eLiterals name="EQUALS" value="6" literal="Equals"/>
+  </eClassifiers>
+</ecore:EPackage>

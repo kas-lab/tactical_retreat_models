@@ -11,8 +11,6 @@ package eu.coresense.resolution.parser.antlr.lexer;
 import org.eclipse.xtext.parser.antlr.Lexer;
 }
 
-FunctionalMapping : 'FunctionalMapping';
-
 RelativeNamespace : 'RelativeNamespace';
 
 SetLifecycleState : 'SetLifecycleState';
@@ -156,8 +154,6 @@ Type : 'type';
 Any : 'Any';
 
 Ns : 'ns:';
-
-HyphenMinusGreaterThanSign : '->';
 
 LeftSquareBracketRightSquareBracket : '[]';
 

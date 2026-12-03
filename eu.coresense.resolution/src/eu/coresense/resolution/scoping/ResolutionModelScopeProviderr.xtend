@@ -23,7 +23,7 @@ import ros.ActionSpec
 class ResolutionModelScopeProviderr  extends AbstractResolutionModelScopeProvider {
 	
 	override getScope(EObject context, EReference reference) {
-	    if (reference == ResolutionModelPackage.Literals.FEATURE_REFERENCE__PARENT || reference == ResolutionModelPackage.Literals.FUNCTIONAL_MAPPING__FEATURE) {
+	    if (reference == ResolutionModelPackage.Literals.FEATURE_REFERENCE__PARENT) {
 	    	val model = EcoreUtil2.getContainerOfType(context, ResolutionModel);
 	        if (model !== null && model.getFeatureModel() !== null) {
 	            val featureModel = model.getFeatureModel();
@@ -93,15 +93,15 @@ class ResolutionModelScopeProviderr  extends AbstractResolutionModelScopeProvide
 		            IScope.NULLSCOPE
 		        )
 	    }
-	   	if (reference == ResolutionModelPackage.Literals.FUNCTIONAL_MAPPING__ACTION) {
-	        val model = EcoreUtil2.getContainerOfType(context, ResolutionModel);
-	     	
-	     	return Scopes.scopeFor(
-	    		allActions(model,context),
-	    		[EObject e | QualifiedName.create(Utilities.escape((e as ActionSpec).name))],
-	    		IScope.NULLSCOPE
-	    	);
-	    }
+//	   	if (reference == ResolutionModelPackage.Literals.FUNCTIONAL_MAPPING__ACTION) {
+//	        val model = EcoreUtil2.getContainerOfType(context, ResolutionModel);
+//	     	
+//	     	return Scopes.scopeFor(
+//	    		allActions(model,context),
+//	    		[EObject e | QualifiedName.create(Utilities.escape((e as ActionSpec).name))],
+//	    		IScope.NULLSCOPE
+//	    	);
+//	    }
 	    return super.getScope(context, reference);
 	}	
 

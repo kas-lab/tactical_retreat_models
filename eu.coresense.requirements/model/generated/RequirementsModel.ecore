@@ -20,7 +20,7 @@
         eType="#//Expression" containment="true"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EEnum" name="QualityAttribute">
-    <eLiterals name="FUNCTIONAL SUITABILITY" literal="Functional suitability"/>
+    <eLiterals name="FUNCTIONAL_SUITABILITY" literal="Functional suitability"/>
     <eLiterals name="PERFORMANCE EFFICIENCY" value="1" literal="Performance efficiency"/>
     <eLiterals name="COMPATIBILITY" value="2" literal="Compatibility"/>
     <eLiterals name="INTERACTION CAPABILITY" value="3" literal="Interaction capability"/>
