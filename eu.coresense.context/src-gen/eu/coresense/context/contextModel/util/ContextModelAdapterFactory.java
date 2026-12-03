@@ -86,6 +86,11 @@ public class ContextModelAdapterFactory extends AdapterFactoryImpl
         return createContextVarAdapter();
       }
       @Override
+      public Adapter caseMissionVar(MissionVar object)
+      {
+        return createMissionVarAdapter();
+      }
+      @Override
       public Adapter caseDoCache(DoCache object)
       {
         return createDoCacheAdapter();
@@ -99,6 +104,16 @@ public class ContextModelAdapterFactory extends AdapterFactoryImpl
       public Adapter caseDataSource(DataSource object)
       {
         return createDataSourceAdapter();
+      }
+      @Override
+      public Adapter caseReference(Reference object)
+      {
+        return createReferenceAdapter();
+      }
+      @Override
+      public Adapter caseCompositeRef(CompositeRef object)
+      {
+        return createCompositeRefAdapter();
       }
       @Override
       public Adapter caseQualifiedRef(QualifiedRef object)
@@ -173,6 +188,21 @@ public class ContextModelAdapterFactory extends AdapterFactoryImpl
   }
 
   /**
+   * Creates a new adapter for an object of class '{@link eu.coresense.context.contextModel.MissionVar <em>Mission Var</em>}'.
+   * <!-- begin-user-doc -->
+   * This default implementation returns null so that we can easily ignore cases;
+   * it's useful to ignore a case when inheritance will catch all the cases anyway.
+   * <!-- end-user-doc -->
+   * @return the new adapter.
+   * @see eu.coresense.context.contextModel.MissionVar
+   * @generated
+   */
+  public Adapter createMissionVarAdapter()
+  {
+    return null;
+  }
+
+  /**
    * Creates a new adapter for an object of class '{@link eu.coresense.context.contextModel.DoCache <em>Do Cache</em>}'.
    * <!-- begin-user-doc -->
    * This default implementation returns null so that we can easily ignore cases;
@@ -213,6 +243,36 @@ public class ContextModelAdapterFactory extends AdapterFactoryImpl
    * @generated
    */
   public Adapter createDataSourceAdapter()
+  {
+    return null;
+  }
+
+  /**
+   * Creates a new adapter for an object of class '{@link eu.coresense.context.contextModel.Reference <em>Reference</em>}'.
+   * <!-- begin-user-doc -->
+   * This default implementation returns null so that we can easily ignore cases;
+   * it's useful to ignore a case when inheritance will catch all the cases anyway.
+   * <!-- end-user-doc -->
+   * @return the new adapter.
+   * @see eu.coresense.context.contextModel.Reference
+   * @generated
+   */
+  public Adapter createReferenceAdapter()
+  {
+    return null;
+  }
+
+  /**
+   * Creates a new adapter for an object of class '{@link eu.coresense.context.contextModel.CompositeRef <em>Composite Ref</em>}'.
+   * <!-- begin-user-doc -->
+   * This default implementation returns null so that we can easily ignore cases;
+   * it's useful to ignore a case when inheritance will catch all the cases anyway.
+   * <!-- end-user-doc -->
+   * @return the new adapter.
+   * @see eu.coresense.context.contextModel.CompositeRef
+   * @generated
+   */
+  public Adapter createCompositeRefAdapter()
   {
     return null;
   }

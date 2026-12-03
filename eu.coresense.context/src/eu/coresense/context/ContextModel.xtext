@@ -1,39 +1,76 @@
-grammar eu.coresense.context.ContextModel with org.eclipse.xtext.common.Terminals
+grammar eu.coresense.context.ContextModel with de.fraunhofer.ipa.ros.Basics
 
 generate contextModel "http://www.coresense.eu/context/ContextModel"
 import "http://www.ipa.fraunhofer.de/ros" as ros
 import "http://www.eclipse.org/emf/2002/Ecore" as ecore
 import "https://coresense.eu/common" as common
-
+import "http://www.ipa.fraunhofer.de/rossystem" as rossys
 
 ContextModel:
+	{ContextModel}
 	(imports+=Import*)
-	context_variables+=ContextVar*;
+	'Environmental'
+	'{'
+	environmental_variables+=ContextVar*
+	'}'
+	'Mission-Related'
+	'{'
+	mission_variables+=MissionVar*
+	'}';
 
 ContextVar:
 	'ContextVariable' name=ID
 	'{'
 		source=DataSource
+		'type:' type=AbstractType
 		'cache?' doCache=DoCache
 		('cache' 'length' length=INT 's')?
 		('period' period=INT 'ns')?
 		('proxy' doProxy=DoProxy)?
-		'function_name' functionName=STRING
+		'function_name' functionName=FunctionName
 		('function_lib' functionLibrary=STRING)?
+		('function_args' functionArgs=STRING)?
+		('thresholds' thresholds+=Literal*)?
 	'}';
+	
+Literal returns common::Literal:
+	IntLiteral
+    | DecimalLiteral
+;
+
+FunctionName returns ecore::EString:
+	STRING | 'meta_count' | 'meta_last_published' | 'meta_has_published'
+;
+
+IntLiteral returns common::IntLiteral:
+    value=INT
+;
+
+DecimalLiteral returns common::DecimalLiteral:
+    value=DECIMAL
+;
+
+
+terminal DECIMAL returns ecore::EBigDecimal:
+    INT '.' INT
+;
+
+MissionVar:
+	action=[ros::ActionSpec] ':' context_vars+=ContextVar*
+;
 
 DoCache:
-	{DoCache} do=BOOLEAN
+	{DoCache} do=ContextBoolean
 ;
 
 DoProxy:
-	{DoProxy} do=BOOLEAN
+	{DoProxy} do=ContextBoolean
 ;
 
 DataSource:
 	'source:'
     (
-        'origin:'ref=QualifiedRef 
+        'origin:'ref=Reference 
     )
 ;
 
@@ -41,33 +78,35 @@ KeyWordArguments:
 	STRING
 ;
 
+Reference:
+	QualifiedRef | CompositeRef
+;
+
+CompositeRef:
+	{CompositeRef}
+	contextVars+=[ContextVar]*
+;
+
+//TODO: Handle remapped topics, actions, services.
 QualifiedRef:
 	QualifiedPublisherRef | QualifiedServiceServerRef | QualifiedActionServerRef
 ;
 QualifiedPublisherRef:
-    'publisher:' node=[ros::Node] '.' publisher=[ros::Publisher]
+    'publisher:' node=[rossys::RosNode] '.' publisher=[ros::Publisher]
 ;
 
 QualifiedServiceServerRef:
-    'service:' node=[ros::Node] '.' serviceServer=[ros::ServiceServer] 'request_kwargs' kwargs=KeyWordArguments
+    'service:' node=[rossys::RosNode] '.' serviceServer=[ros::ServiceServer] 'request_kwargs' kwargs=KeyWordArguments
 ;
 
 QualifiedActionServerRef:
-    'action:' node=[ros::Node] '.' actionServer=[ros::ActionServer] 'goal_kwargs' kwargs=KeyWordArguments
+    'action:' node=[rossys::RosNode] '.' actionServer=[ros::ActionServer] 'goal_kwargs' kwargs=KeyWordArguments
 ;
 
 Import returns common::Import:
 	'import' importURI=STRING ';'
 ;
 
-
-terminal DIGIT: '0'..'9';
-
-terminal BINARY: ('0b'|'0B')('0'|'1')+;
-
-terminal DOUBLE returns ecore::EDouble: (DIGIT* | ('-' DIGIT*) ) (('.' DECINT*) | (('.' DIGIT*)? ('E'|'e') ('-'|'+')? DIGIT*));  // Use terminal to avoid 'e' turning into a keyword
-terminal DECINT: '0' | ('1'..'9' DIGIT*) | ('-''0'..'9' DIGIT*) ;
-
-terminal BOOLEAN returns ecore::EBoolean:
-    'true' | 'false'
+ContextBoolean returns ecore::EBoolean:
+	BOOLEAN
 ;
